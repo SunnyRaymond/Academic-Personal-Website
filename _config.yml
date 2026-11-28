@@ -256,6 +256,7 @@ exclude:
   - gems/
   - migrations/
   - vendor
+  - vercel.json
 keep_files:
   - CNAME
   - .nojekyll

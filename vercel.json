@@ -1,0 +1,5 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "RUBYOPT=-EUTF-8 JEKYLL_ENV=production bundle exec jekyll build --baseurl=",
+  "outputDirectory": "_site"
+}
