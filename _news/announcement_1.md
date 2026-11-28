@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2015-10-22 15:59:00-0400
+date: 2025-11-05
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement.
+[Envisage](https://pr.ieeevis.org/year/2025/program/paper_ae49090b-23a7-453b-8d5d-eb0ad8893a08.html) was presented at IEEE VIS 2025.

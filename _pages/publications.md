@@ -7,8 +7,10 @@ nav: true
 nav_order: 1
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}">
+{% include bib_search.liquid %}
 
-<div class="publications personal-publications">
-  {% bibliography %}
+<div class="publications">
+
+{% bibliography %}
+
 </div>

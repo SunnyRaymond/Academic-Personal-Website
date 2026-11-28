@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2016-01-15 07:59:00-0400
+date: 2026-11-23
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement with Markdown emoji! :sparkles: :smile:
+[LoopQ](https://arxiv.org/abs/2611.30178), our work on on-policy quantization for vision-language-action models, is available on arXiv.

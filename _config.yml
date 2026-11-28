@@ -2,12 +2,13 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Yichen Guo
+title: blank # use the full name with al-folio's default styling
 first_name: Yichen
 last_name: Guo
 description: >
   Yichen Guo is a computer science undergraduate at Nanyang Technological University researching efficient embodied AI and robot learning.
-footer_text: Based on <a href="https://github.com/alshedivat/al-folio">al-folio</a>.
+footer_text: >
+  Powered by <a href="https://jekyllrb.com/">Jekyll</a> with the <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
 keywords: Yichen Guo, embodied AI, world action models, robot learning, model quantization
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: yichen-icon.png
@@ -90,14 +91,14 @@ al_folio:
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: false
-search_enabled: false
-socials_in_search: false
+footer_fixed: true
+search_enabled: true
+socials_in_search: true
 posts_in_search: false
-bib_search: false
+bib_search: true
 
 # Dimensions
-max_width: 1152px
+max_width: 930px
 
 # -----------------------------------------------------------------------------
 # Open Graph & Schema.org
@@ -229,7 +230,6 @@ exclude:
   - package.json
   - package-lock.json
   - _books/
-  - _news/
   - _posts/
   - _projects/
   - _teachings/
@@ -237,7 +237,6 @@ exclude:
   - _pages/blog.md
   - _pages/books.md
   - _pages/dropdown.md
-  - _pages/news.md
   - _pages/plugins.md
   - _pages/profiles.md
   - _pages/projects.md
@@ -430,7 +429,7 @@ max_author_limit: # show all authors
 more_authors_animation_delay: 10 # more authors are revealed on click using animation; smaller delay means faster animation
 
 # Enables publication thumbnails. If disabled, none of the publications will display thumbnails, even if specified in the bib entry.
-enable_publication_thumbnails: false
+enable_publication_thumbnails: true
 
 # -----------------------------------------------------------------------------
 # Jekyll Link Attributes
@@ -485,10 +484,10 @@ enable_masonry: true # enables automatic project cards arrangement
 enable_math: true # enables math typesetting (uses MathJax)
 enable_tooltips: false # enables automatic tooltip links generated for each section titles on pages and posts
 enable_darkmode: true # enables switching between light/dark modes
-enable_navbar_social: false # enables displaying social links in the navbar on the about page
+enable_navbar_social: true # enables displaying social links in the navbar on the about page
 enable_project_categories: true # enables categorization of projects into multiple categories
 enable_medium_zoom: true # enables image zoom feature (as on medium.com)
-enable_progressbar: false
+enable_progressbar: true # enables a horizontal progress bar linked to the vertical scroll position
 enable_video_embedding: false # enables video embedding for bibtex entries. If false, the button opens the video link in a new window.
 
 # -----------------------------------------------------------------------------
@@ -700,7 +699,9 @@ third_party_libraries:
 # Get external JSON data
 # -----------------------------------------------------------------------------
 
-jekyll_get_json: []
+jekyll_get_json:
+  - data: resume
+    json: assets/json/resume.json
 
 jsonresume:
   - basics
