@@ -1,34 +1,77 @@
 ---
-layout: about
-title: about
+layout: default
+title: Home
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
-
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
-
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
-
-announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
-latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+<link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}">
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+<div class="personal-home">
+  <section class="profile-hero" aria-labelledby="profile-name">
+    <div class="profile-intro">
+      <p class="site-label">Computer Science · NTU Singapore</p>
+      <h1 id="profile-name">Yichen Guo</h1>
+      <p class="profile-native" lang="zh-Hans">郭奕辰</p>
+      <p class="profile-lead">
+        I study how to make robot learning models small enough to run onboard while preserving the predictions they use to act.
+      </p>
+      <p class="profile-bio">
+        I’m a computer science undergraduate at Nanyang Technological University. At the NTU Deep Efficiency Lab, I work with Prof. Yawei Li on low-bit inference for world action models and vision-language-action policies.
+      </p>
+      <div class="profile-actions">
+        <a class="site-button site-button-primary" href="#research">Explore research <span aria-hidden="true">↓</span></a>
+        <a class="site-button site-button-outline" href="{{ '/cv/' | relative_url }}">View CV <span aria-hidden="true">→</span></a>
+      </div>
+      <ul class="profile-links" aria-label="Contact and profiles">
+        <li><a href="mailto:{{ site.data.socials.email }}">Email</a></li>
+        <li><a href="https://github.com/{{ site.data.socials.github_username }}">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}/">LinkedIn</a></li>
+      </ul>
+    </div>
+    <figure class="profile-photo">
+      <img src="{{ '/assets/img/yichen-guo.webp' | relative_url }}" width="640" height="720" alt="Portrait of Yichen Guo" fetchpriority="high">
+    </figure>
+  </section>
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+  <section id="research" class="home-research" aria-labelledby="research-title">
+    <div class="research-heading">
+      <h2 id="research-title">Selected research</h2>
+      <a class="site-text-link" href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a>
+    </div>
+
+    <article class="featured-paper" aria-labelledby="featured-title">
+      <figure class="featured-photo">
+        <img src="{{ '/assets/img/laq-robot.webp' | relative_url }}" width="320" height="240" alt="AgileX PiPER robot arm stacking boxes during a LAQ experiment" loading="lazy">
+        <figcaption>Box stacking with AgileX PiPER</figcaption>
+      </figure>
+      <div class="featured-copy">
+        <p class="site-label">First author · arXiv 2026</p>
+        <h3 id="featured-title">Don’t Lose the Future</h3>
+        <p>LAQ preserves the predicted future when quantizing world action models to 4-bit weights, activations, and KV caches.</p>
+        <dl class="paper-metrics">
+          <div><dt>Model compression</dt><dd>3.8×</dd></div>
+          <div><dt>Lower peak GPU memory</dt><dd>2.3×</dd></div>
+          <div><dt>Inference speedup</dt><dd>1.66×</dd></div>
+        </dl>
+        <div class="paper-links">
+          <a href="https://arxiv.org/abs/2611.25614">Read paper <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/SunnyRaymond/LAQ">Code &amp; demos <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </article>
+
+    <div class="other-research">
+      <article>
+        <p class="site-label">arXiv · 2026</p>
+        <h3><a href="{{ '/publications/#chen2026loopq' | relative_url }}">Quantizing in the Loop <span aria-hidden="true">→</span></a></h3>
+        <p>On-policy calibration for vision-language-action models at ultra-low precision.</p>
+      </article>
+      <article>
+        <p class="site-label">IEEE TVCG · VIS 2025</p>
+        <h3><a href="{{ '/publications/#wen2026envisage' | relative_url }}">Envisage <span aria-hidden="true">→</span></a></h3>
+        <p>An interactive system for expressing and refining complex graph queries.</p>
+      </article>
+    </div>
+
+  </section>
+</div>
